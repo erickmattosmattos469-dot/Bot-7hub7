@@ -1,0 +1,13 @@
+﻿{
+    "botid": "",
+    "CLIENT_ID": "",
+    "EXPIRATION": "",
+    "versao": "1.0",
+    "sistema": true,
+    "status": {
+        "name": "Desenvolvido por the icon",
+        "type": "streaming"
+    },
+    "server": "",
+    "personagem_atendente": "nenhum"
+}
